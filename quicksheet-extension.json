@@ -1,0 +1,12 @@
+{
+  "name": "quicksheet-color",
+  "version": "1.0.0",
+  "description": "Color code converter: hex ↔ RGB ↔ HSL ↔ CSS named colors + palette generator",
+  "author": "Deskworks",
+  "prefix": "color",
+  "entry": "dotnet run --project QuickSheetColor/QuickSheetColor.csproj",
+  "params": ["color_expression"],
+  "width": 1,
+  "height": 12,
+  "repository": "https://github.com/Deskworks/quicksheet-color"
+}
